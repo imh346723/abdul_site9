@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+}
+
+h1{
+    box-shadow: 2px 10px 10px 0px blue;
+    width: 75%;
+    background-color: lightgreen;
+    font-size: 75px;
+}
+
+ul{
+    background-color: lightgreen;
+    width: 180px;
+    border:3px solid purple;
+    color:purple;
+    font-size:25px;
+}
+
+header{
+    background-image: linear-gradient(to right,lightgreen,blue);
+    padding: 20px 0px 20px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.link-header{
+    text-decoration: none;
+    background-color: orange;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 15px;
+    color:black;
+}
+
+.link-header:hover{
+    background-image: linear-gradient(lightgreen,blue);
+    box-shadow: 0px 5px 5px 0px lightgreen,0 10px 5px 0 blue;
+    transition: all 0.5s linear;
+}
+
+.text-big{
+    font-size: 35px;
+    margin-left: 60px;
+}
+
+p{
+    font-size: 30px;
+    margin-left: 60px;
+}
+
+footer{
+    padding:40px;
+    background-color: blue;
+    border-radius: 20px 20px 0 0;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color:blueviolet;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: lightblue;
+    margin-top: 20px;
+}
+
+nav a:hover{
+    background-image: linear-gradient(white,lightblue);
+    
+}
